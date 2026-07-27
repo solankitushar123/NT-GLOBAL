@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — drawn from the NT Global Exports mark */
+  --color-forest-950: #061913;
+  --color-forest-900: #0a2419;
+  --color-forest-800: #0f331f;
+  --color-forest-700: #163f27;
+  --color-forest-600: #1f5133;
+  --color-gold-600: #a97f2f;
+  --color-gold-500: #c9a24d;
+  --color-gold-400: #d9b866;
+  --color-gold-300: #e8cd8a;
+  --color-cream-100: #faf7ef;
+  --color-cream-200: #f2ecdc;
+  --color-stone-300: #e4dcc6;
+  --color-ink-900: #14201a;
+  --color-ink-700: #3a473f;
+  --color-ink-500: #667066;
+
+  --font-display: "DM Serif Display", "Times New Roman", serif;
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cream-100 text-ink-900 font-body antialiased; }
+  h1, h2, h3, h4 { @apply font-display font-semibold text-forest-950 leading-tight; }
+  a { @apply no-underline text-inherit; }
+}
+
+@layer utilities {
+  /* Hexagon clip, echoing the logo's hex seal */
+  .clip-hex {
+    clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0% 50%);
+  }
+
+  /* Infinite ticker strip */
+  @keyframes scroll-left {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .animate-scroll-left {
+    animation: scroll-left 32s linear infinite;
+  }
+
+  /* Scroll-reveal (paired with the useReveal hook) */
+  [data-animate] {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-animate].in-view {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
