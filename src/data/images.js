@@ -15,7 +15,7 @@ export const IMAGES = {
   companyBanner: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMFYKmg4KH2U4HUu-KOdzuSXMn9us11X4X3JTxVVn2I9RYf8uR5jfV-8c&s=10',
   companyPhoto: 'https://aravlytrading.com/media/home/lg/hero-about.webp',
   productsBanner: 'https://www.ibef.org/discoverindia/indian-millets/assets/images/millets-banner.jpg',
-  contactBanner: 'https://placehold.co/1920x600/0a2419/e8cd8a?text=Contact+Banner',
+  contactBanner: 'https://t4.ftcdn.net/jpg/05/80/25/55/360_F_580255510_wtk8h1ajvuDHTDmuA7kySPpuxagf1N6J.jpg',
 
   categorySeeds: 'https://aravlytrading.com/media/products/category/lg/category-seeds.webp',
   categoryGrains: 'https://aravlytrading.com/media/products/category/lg/category-grains.webp',

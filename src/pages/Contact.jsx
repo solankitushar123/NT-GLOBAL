@@ -43,6 +43,8 @@ export default function Contact() {
   return (
     <>
       <PageHero
+      image={IMAGES.contactBanner}
+        alt="Contact NT Global Exports"
         crumb="Contact"
         title="Let's talk trade"
         body="Whether it's a container of rice for export or a domestic order of stone-ground spices — tell us what you need and we'll get back with pricing and availability."
@@ -122,7 +124,7 @@ export default function Contact() {
                   <label htmlFor="message" className={labelClass}>Tell us what you need</label>
                   <textarea id="message" name="message" required placeholder="Product, quantity, destination (export or domestic), and timeline" value={form.message} onChange={handleChange} rows={5} className={`${inputClass} resize-y min-h-[120px]`} />
                 </div>
-                <Button type="submit" size="lg" block>Send Enquiry <ArrowIcon /></Button>
+                <Button type="submit" size="lg" block>Send Enquiry</Button>
                 <p className="text-[12.5px] text-ink-500 mt-3.5">Prefer not to use email? Call or WhatsApp us at +91 97133 18696 — we typically respond within one business day.</p>
                 {status && <p className="mt-4 text-sm font-bold text-forest-700">{status}</p>}
               </form>
